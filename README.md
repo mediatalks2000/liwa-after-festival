@@ -2,7 +2,7 @@
 
 A small Arabic/English web prototype for small date producers in Liwa, Al Dhafra, built for Tatweer Hackathon Edition 2 (Track 2: Community).
 
-**Live demo:** https://mediatalks2000.github.io/liwa-after-festival/
+**Live demo:** https://mediatalks2000.github.io/liwa-after-festival/ · **Video:** https://mediatalks2000.github.io/liwa-after-festival/evidence/demo.mp4 · **Evidence summary:** [EVIDENCE.md](EVIDENCE.md)
 
 ## Problem and user
 
