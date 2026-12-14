@@ -20,6 +20,10 @@ The participant passed on a draft and written comments from a date merchant (the
 - For delivery, the message should also say the buyer's area and when they want it, so the merchant can give the delivery cost and say whether it can arrive in time.
 - No help was needed. The first time, the new name was added to the demo name instead of replacing it, so the old name had to be deleted first.
 
+## Changes made from the merchant's feedback, 14 December 2026
+
+The name field now starts empty with the demo name as a hint, so typing cannot add to it. Two optional fields (area, wanted date) add delivery lines to the draft. `node --test`: 4 pass, 0 fail. Checked in a browser with synthetic data. **The merchant has not retried it yet.**
+
 ## Not yet done
 
 - Timed, observed tests, and a retest after changes from the merchant feedback.

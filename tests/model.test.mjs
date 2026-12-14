@@ -24,3 +24,10 @@ test('Arabic draft works for every product and says it was not sent', () => {
     assert.match(draft, /لم تُرسل/);
   }
 });
+
+test('area and date are added only when given', () => {
+  assert.doesNotMatch(makeEnquiry(ok), /My area|Wanted on/);
+  const draft = makeEnquiry({ ...ok, area: ' Madinat Zayed ', date: '2026-12-20', language: 'ar' });
+  assert.match(draft, /منطقتي: Madinat Zayed\./);
+  assert.match(draft, /أحتاجه بتاريخ: 2026-12-20\./);
+});

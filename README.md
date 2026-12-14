@@ -11,7 +11,7 @@ Working hypothesis: festival visitors lose touch with a small producer after the
 ## What it does
 
 1. Shows a demonstration producer page with two fictional date products; the display name can be previewed locally.
-2. Lets a visitor choose a product and quantity (1–20) and writes an enquiry draft in Arabic or English.
+2. Lets a visitor choose a product and quantity (1–20), optionally adds their area and wanted date for delivery, and writes an enquiry draft in Arabic or English.
 3. The visitor can copy or download the draft. Nothing is sent, ordered or paid for by the app.
 
 The draft is built from a fixed template (no AI, no network, no subscription).
